@@ -275,8 +275,18 @@ Every folder ships its own `pyproject.toml` and `.env.example`, so you can `uv s
 | 17 | `Building a Support App with MCP 11-10-2026` | A full support app: backend, MCP server, role-based auth and a web UI |
 | 18 | `Getting Started with LangGraph 17-10-2026` | State, nodes and edges, with generated graph diagrams |
 | 19 | `Types of Graphs 18-10-2026` | Conditional edges, parallel nodes and loops |
+| 20 | `Types of Graphs (Part - 2) 31-10-2026` | Reducers and the first human-in-the-loop graph |
+| 21 | `Types of Graphs (Part - 3) 01-11-2026` | Tools in a graph, HITL with tools and SQLite checkpoints |
+| 22 | `Types of Graphs (Part - 4) 07-11-2026` | Parallel interrupts and subgraphs |
+| 23 | `Advance LangGraph 14-11-2026` | Subgraph memory, `Command` and `Send` |
+| 24 | `Advance LangGraph (part - 2) 15-11-2026` | Dynamic nodes and conditional edges, plus a new `agents` project |
+| 25 | `Agents in Langgraph 21-11-2026` | Streaming, human approval, supervisor, handoffs and deep agents |
+| 26 | `Agentic AI Final Project 22-11-2026` | Meal planner: multi-agent, RAG, MCP, Postgres memory, API and web UI |
+| 27 | `CrewAI Fundamentals – Agents, Tasks & Multi-Agent Collaboration 27-11-2026` | Agents, tasks and multi-agent collaboration with CrewAI |
+| 28 | `CrewAI Advanced 29-11-2026` | Tools, delegation, hierarchical crews and guardrails, with class diagrams |
+| 29 | `CrewAI Class 06-12-2026` | Knowledge sources, RAG with Chroma and the education advisor mini project |
 
-> 📌 **A new folder is added after every weekend session** as the course moves through LangGraph, CrewAI, A2A, security, observability, cloud deployment and the FDE capstone.
+> 📌 **A new folder is added after every weekend session** as the course moves through A2A, security, observability, cloud deployment and the FDE capstone.
 
 
 ---
