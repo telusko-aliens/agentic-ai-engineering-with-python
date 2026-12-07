@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local vector store built by the RAG scripts
+chroma_db/
+
+# Output written by the crews
+recommendation.json
+*_output.md
