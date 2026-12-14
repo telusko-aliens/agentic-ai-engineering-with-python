@@ -1,0 +1,31 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Flow diagrams written by flow.plot()
+*_flow.html
+order_flow.html
+payment_flow.html
+conditional_order_flow.html
+content_flow.html
+
+# Output written by the content flow
+article.md
+
+# SQLite state written by @persist()
+*.db
+*.db-shm
+*.db-wal

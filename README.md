@@ -285,6 +285,8 @@ Every folder ships its own `pyproject.toml` and `.env.example`, so you can `uv s
 | 27 | `CrewAI Fundamentals – Agents, Tasks & Multi-Agent Collaboration 27-11-2026` | Agents, tasks and multi-agent collaboration with CrewAI |
 | 28 | `CrewAI Advanced 29-11-2026` | Tools, delegation, hierarchical crews and guardrails, with class diagrams |
 | 29 | `CrewAI Class 06-12-2026` | Knowledge sources, RAG with Chroma and the education advisor mini project |
+| 30 | `CrewAI Flows 12-12-2026` | CrewAI Flows: routers, structured state, parallel branches, human in the loop and persistence |
+| 31 | `CrewAI Project 13-12-2026` | Telusko Support full stack: CrewAI backend on FastAPI, Postgres with pgvector and a React frontend |
 
 > 📌 **A new folder is added after every weekend session** as the course moves through A2A, security, observability, cloud deployment and the FDE capstone.
 

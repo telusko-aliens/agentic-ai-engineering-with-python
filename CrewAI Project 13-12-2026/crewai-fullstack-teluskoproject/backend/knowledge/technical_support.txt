@@ -1,0 +1,26 @@
+TELUSKO SUPPORT AI - TECHNICAL SUPPORT GUIDE
+
+LOGIN ISSUES
+
+Students experiencing login issues should verify
+their registered email address, reset their password,
+clear browser cache and try logging in again.
+
+VIDEO PLAYBACK ISSUES
+
+Check the internet connection.
+Refresh the browser.
+Disable unnecessary browser extensions.
+Try another browser.
+Contact technical support if the issue persists.
+
+COURSE ACCESS ISSUES
+
+Verify that the course payment was successful.
+Log out and log in again.
+Check the My Courses section.
+
+SUPPORT HOURS
+
+Technical support is available Monday to Saturday,
+between 9 AM and 6 PM.
